@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Packages | Explore India</title>
+  <meta name="description" content="Budget, family, honeymoon, adventure, luxury and weekend packages across India.">
+  <meta property="og:title" content="Travel Packages | Explore India">
+  <meta property="og:description" content="Budget, family, honeymoon, adventure, luxury and weekend packages across India.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/destinations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/destinations.js" defer></script>
+</head>
+<body data-page="packages">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-banner">
+      <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&q=75&w=1800" alt="" class="page-banner-img" fetchpriority="high">
+      <div class="container"><h1>Travel packages</h1><p>Pick a style of trip, then make it yours.</p></div>
+    </section>
+    <section class="section"><div class="container">
+      <div class="chips" id="category-chips" role="group" aria-label="Package type"><button type="button" class="chip" data-value="" aria-pressed="true">All</button><button type="button" class="chip" data-value="Budget Travel" aria-pressed="false">Budget Travel</button><button type="button" class="chip" data-value="Family Tour" aria-pressed="false">Family Tour</button><button type="button" class="chip" data-value="Honeymoon Package" aria-pressed="false">Honeymoon</button><button type="button" class="chip" data-value="Adventure Trip" aria-pressed="false">Adventure</button><button type="button" class="chip" data-value="Luxury Holiday" aria-pressed="false">Luxury</button><button type="button" class="chip" data-value="Weekend Getaway" aria-pressed="false">Weekend</button></div>
+      <p id="result-count" class="muted" aria-live="polite"></p>
+      <div id="package-grid" class="card-grid"></div>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile | Explore India</title>
+  <meta name="description" content="Your profile and booking history.">
+  <meta property="og:title" content="My Profile | Explore India">
+  <meta property="og:description" content="Your profile and booking history.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body data-page="profile">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="section page-top"><div class="container">
+      <div id="profile-card" class="panel profile-card" aria-live="polite"></div>
+      <h2>My bookings</h2>
+      <div id="bookings-list" class="booking-list" aria-live="polite"></div>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>

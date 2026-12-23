@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Account | Explore India</title>
+  <meta name="description" content="Register to book Indian holidays and keep your booking history.">
+  <meta property="og:title" content="Create Account | Explore India">
+  <meta property="og:description" content="Register to book Indian holidays and keep your booking history.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="auth-layout">
+      <div class="auth-visual"><img src="https://images.unsplash.com/photo-1564329494258-3f72215ba175?auto=format&fit=crop&q=75&w=1200" alt="Boats on Dal Lake, Kashmir"></div>
+      <div class="auth-card"><h1>Create your account</h1><p class="muted">It takes less than a minute.</p>
+        <form id="register-form" novalidate>
+          <div class="field"><label for="full_name">Full name</label><input id="full_name" name="full_name" type="text" autocomplete="name" required minlength="2" maxlength="100"><small class="error" aria-live="polite"></small></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="error" aria-live="polite"></small></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required><small class="error" aria-live="polite"></small></div>
+          <div class="field"><label for="password">Password (8+ characters, with a letter and a number)</label><input id="password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128"><small class="error" aria-live="polite"></small></div>
+          <div class="field"><label for="confirm">Confirm password</label><input id="confirm" name="confirm" type="password" autocomplete="new-password" required><small class="error" aria-live="polite"></small></div>
+          <p class="form-error" role="alert"></p>
+          <button class="btn btn-accent btn-block" type="submit">Register</button>
+        </form>
+        <p>Already registered? <a id="switch-link" href="login.html">Log in</a></p></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>

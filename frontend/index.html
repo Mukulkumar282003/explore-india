@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover Incredible India | Explore India</title>
+  <meta name="description" content="Book Indian holidays: Kashmir, Kerala, Goa, Rajasthan, Ladakh and more, with clear per-person pricing.">
+  <meta property="og:title" content="Discover Incredible India | Explore India">
+  <meta property="og:description" content="Book Indian holidays: Kashmir, Kerala, Goa, Rajasthan, Ladakh and more, with clear per-person pricing.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/destinations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/destinations.js" defer></script>
+</head>
+<body data-page="home" class="has-hero">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=75&w=2000" alt="The Taj Mahal in Agra" fetchpriority="high">
+      <div class="container hero-content">
+        <span class="eyebrow">Curated journeys across India</span>
+        <h1>Discover the Incredible Beauty of India</h1>
+        <p>Explore India's most beautiful destinations and create unforgettable memories.</p>
+        <form class="hero-search" action="destinations.html" role="search">
+          <label for="hero-q" class="sr-only">Search destinations</label>
+          <input id="hero-q" name="q" type="search" placeholder="Where do you want to go? Try Kerala" maxlength="60" list="destination-names" autocomplete="off">
+          <datalist id="destination-names"></datalist>
+          <button class="btn btn-accent" type="submit">Search</button>
+        </form>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="destinations.html">Explore Now</a>
+          <a class="btn btn-ghost" href="packages.html">View Packages</a>
+        </div>
+      </div>
+    </section>
+    <section class="section"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Where to next</span><h2>Popular destinations</h2><p>Places travellers ask us about most.</p></div>
+      <div id="popular-grid" class="card-grid" aria-live="polite"></div>
+      <p class="center"><a class="btn btn-primary" href="destinations.html">See all destinations</a></p>
+    </div></section>
+    <section class="section section-alt"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Ready to go</span><h2>Trending travel packages</h2></div>
+      <div id="trending-grid" class="card-grid" aria-live="polite"></div>
+      <p class="center"><a class="btn btn-primary" href="packages.html">View all packages</a></p>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">The difference</span><h2>Why choose us</h2></div>
+      <div class="feature-grid"><article class="feature reveal"><span class="feature-icon" aria-hidden="true">🧭</span><h3>Planned by region</h3><p>Itineraries built around travel times and the right season for each place.</p></article><article class="feature reveal"><span class="feature-icon" aria-hidden="true">💰</span><h3>Clear pricing</h3><p>Your estimate shows the fare, extra nights and GST before you confirm.</p></article><article class="feature reveal"><span class="feature-icon" aria-hidden="true">🛎️</span><h3>Trip support</h3><p>Every package includes pickup, drop and round-the-clock assistance.</p></article><article class="feature reveal"><span class="feature-icon" aria-hidden="true">🔒</span><h3>Secure account</h3><p>Passwords are hashed and your booking history is visible only to you.</p></article></div>
+    </div></section>
+    <section class="section section-alt"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Do more</span><h2>Travel experiences and activities</h2></div>
+      <div class="experience-grid"><a class="experience reveal" href="destinations.html?experience=Adventure"><img src="https://images.unsplash.com/photo-1674187219704-be3cd35a80b7?auto=format&fit=crop&q=75&w=700" alt="Lake surrounded by high mountains in Ladakh" loading="lazy"><span><strong>Adventure</strong><small>Rafting, treks and high passes</small></span></a><a class="experience reveal" href="destinations.html?experience=Heritage"><img src="https://images.unsplash.com/photo-1650530777057-3a7dbc24bf6c?auto=format&fit=crop&q=75&w=700" alt="Pink sandstone facade of Hawa Mahal" loading="lazy"><span><strong>Heritage</strong><small>Forts, palaces and temples</small></span></a><a class="experience reveal" href="destinations.html?experience=Beaches"><img src="https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?auto=format&fit=crop&q=75&w=700" alt="Beach huts and palm trees in Goa" loading="lazy"><span><strong>Beaches</strong><small>Sun, sand and seafood</small></span></a><a class="experience reveal" href="destinations.html?experience=Wildlife"><img src="https://images.unsplash.com/photo-1675296098616-53e3d4a1dd57?auto=format&fit=crop&q=75&w=700" alt="Rhinos standing in tall grass" loading="lazy"><span><strong>Wildlife</strong><small>Safaris and birdwatching</small></span></a><a class="experience reveal" href="destinations.html?experience=Spiritual"><img src="https://images.unsplash.com/photo-1561359313-0639aad49ca6?auto=format&fit=crop&q=75&w=700" alt="Boats on the Ganga before the ghats of Varanasi" loading="lazy"><span><strong>Spiritual</strong><small>Ghats, aarti and monasteries</small></span></a><a class="experience reveal" href="destinations.html?experience=Nature"><img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&q=75&w=700" alt="Houseboat on palm-lined Kerala backwaters" loading="lazy"><span><strong>Nature</strong><small>Backwaters, tea hills and waterfalls</small></span></a></div>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Reviews</span><h2>What travellers say</h2><p>These are sample reviews that show the layout. Replace them with real customer feedback before launch.</p></div>
+      <div class="review-grid"><figure class="review reveal"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Example: The houseboat night was the highlight, and every pickup was on time.</blockquote><figcaption><strong>Sample traveller A</strong><span>Kerala Family Tour</span></figcaption></figure><figure class="review reveal"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Example: Acclimatisation was planned properly, so we enjoyed Pangong without rushing.</blockquote><figcaption><strong>Sample traveller B</strong><span>Ladakh Adventure Trip</span></figcaption></figure><figure class="review reveal"><div class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</div><blockquote>Example: Lovely stay and lake view. We would have liked one more free evening.</blockquote><figcaption><strong>Sample traveller C</strong><span>Udaipur Honeymoon Package</span></figcaption></figure></div>
+    </div></section>
+    <section class="section newsletter"><div class="container narrow center">
+      <h2>Get travel ideas in your inbox</h2>
+      <p>Seasonal picks and new packages. No spam.</p>
+      <form id="newsletter-form" class="inline-form" novalidate>
+        <div class="field"><label for="news-email" class="sr-only">Email address</label>
+          <input id="news-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <small class="error" aria-live="polite"></small></div>
+        <button class="btn btn-accent" type="submit">Subscribe</button>
+      </form>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>

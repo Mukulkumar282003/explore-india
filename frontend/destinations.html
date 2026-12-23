@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Explore India</title>
+  <meta name="description" content="Browse 27 Indian destinations by region, experience, price and rating.">
+  <meta property="og:title" content="Destinations | Explore India">
+  <meta property="og:description" content="Browse 27 Indian destinations by region, experience, price and rating.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/destinations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/destinations.js" defer></script>
+</head>
+<body data-page="destinations">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-banner">
+      <img src="https://images.unsplash.com/photo-1773739967497-e09144a822d4?auto=format&fit=crop&q=75&w=1800" alt="" class="page-banner-img" fetchpriority="high">
+      <div class="container"><h1>Destinations</h1><p>From Himalayan passes to tropical coasts.</p></div>
+    </section>
+    <section class="section"><div class="container">
+      <form id="filter-form" class="filters" role="search">
+        <div class="field"><label for="q">Search</label><input id="q" name="q" type="search" placeholder="Name or state" maxlength="60"></div>
+        <div class="field"><label for="max-price">Starting price up to</label><select id="max-price">
+          <option value="">Any price</option><option value="8000">₹8,000</option><option value="12000">₹12,000</option><option value="18000">₹18,000</option><option value="30000">₹30,000</option></select></div>
+        <div class="field"><label for="sort">Sort by</label><select id="sort">
+          <option value="popular">Recommended</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Rating</option></select></div>
+      </form>
+      <div class="chips" id="region-chips" role="group" aria-label="Region"><button type="button" class="chip" data-value="" aria-pressed="true">All India</button><button type="button" class="chip" data-value="North" aria-pressed="false">North</button><button type="button" class="chip" data-value="South" aria-pressed="false">South</button><button type="button" class="chip" data-value="East & Northeast" aria-pressed="false">East & Northeast</button><button type="button" class="chip" data-value="West & Central" aria-pressed="false">West & Central</button></div>
+      <div class="chips" id="experience-chips" role="group" aria-label="Experience"><button type="button" class="chip" data-value="" aria-pressed="true">All experiences</button><button type="button" class="chip" data-value="Adventure" aria-pressed="false">Adventure</button><button type="button" class="chip" data-value="Heritage" aria-pressed="false">Heritage</button><button type="button" class="chip" data-value="Beaches" aria-pressed="false">Beaches</button><button type="button" class="chip" data-value="Wildlife" aria-pressed="false">Wildlife</button><button type="button" class="chip" data-value="Spiritual" aria-pressed="false">Spiritual</button><button type="button" class="chip" data-value="Nature" aria-pressed="false">Nature</button><button type="button" class="chip" data-value="Mountains" aria-pressed="false">Mountains</button><button type="button" class="chip" data-value="Desert" aria-pressed="false">Desert</button><button type="button" class="chip" data-value="Food" aria-pressed="false">Food</button></div>
+      <p id="result-count" class="muted" aria-live="polite"></p>
+      <div id="destination-grid" class="card-grid"></div>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>

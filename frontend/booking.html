@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Your Trip | Explore India</title>
+  <meta name="description" content="Choose a destination and package, see the estimated price and book.">
+  <meta property="og:title" content="Book Your Trip | Explore India">
+  <meta property="og:description" content="Choose a destination and package, see the estimated price and book.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body data-page="booking">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="page-banner">
+      <img src="https://images.unsplash.com/photo-1706021173837-5918d8bae041?auto=format&fit=crop&q=75&w=1800" alt="" class="page-banner-img" fetchpriority="high">
+      <div class="container"><h1>Book your trip</h1><p>See your estimate before you confirm.</p></div>
+    </section>
+    <section class="section"><div class="container">
+      <div id="confirmation" class="panel confirmation" hidden tabindex="-1"></div>
+      <div id="booking-layout" class="booking-layout">
+        <form id="booking-form" class="panel" novalidate>
+          <p id="login-note" class="notice" hidden>You need to <a href="login.html?next=booking.html">log in</a> or <a href="register.html?next=booking.html">register</a> to confirm a booking. Your details are kept while you do.</p>
+          <div class="form-grid">
+            <div class="field"><label for="full_name">Full name</label><input id="full_name" name="full_name" type="text" autocomplete="name" required minlength="2" maxlength="100"><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="destination_id">Destination</label><select id="destination_id" name="destination_id" required></select><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="package_id">Package selection</label><select id="package_id" name="package_id" required></select><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="travelers">Number of travelers</label><input id="travelers" name="travelers" type="number" min="1" max="20" value="2" required inputmode="numeric"><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="travel_date">Travel date</label><input id="travel_date" name="travel_date" type="date" required><small class="error" aria-live="polite"></small></div>
+            <div class="field"><label for="return_date">Return date</label><input id="return_date" name="return_date" type="date" required><small class="error" aria-live="polite"></small></div>
+          </div>
+          <div class="field"><label for="special_requests">Special requests (optional)</label><textarea id="special_requests" name="special_requests" rows="4" maxlength="1000"></textarea><small class="error" aria-live="polite"></small></div>
+          <p class="form-error" role="alert"></p>
+          <button class="btn btn-accent btn-block" type="submit">Confirm booking</button>
+          <p class="muted small">No payment is taken now. Your booking is saved as pending.</p>
+        </form>
+        <aside class="panel summary" aria-live="polite"><h2>Estimated price</h2><div id="price-summary"><p class="muted">Choose a package and dates to see your estimate.</p></div></aside>
+      </div>
+    </div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p class="noscript">Explore India needs JavaScript to load destinations and bookings.</p></noscript>
+</body>
+</html>
